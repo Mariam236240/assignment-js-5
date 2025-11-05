@@ -1,0 +1,170 @@
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+  margin-top: 30px;
+  border-radius: 12px 12px 0 0;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #00bcd4;
+}
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0d1117;
+  color: #fff;
+  background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px 50px;
+}
+
+header h1 {
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+}
+
+header h1 i {
+  color: #00bcd4;
+  margin-right: 10px;
+}
+
+nav a {
+  color: #bbb;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #00bcd4;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 40px auto 20px;
+}
+
+.search-box input {
+  width: 40%;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  border-radius: 25px 0 0 25px;
+}
+
+.search-box button {
+  padding: 12px 25px;
+  border: none;
+  background-color: #00bcd4;
+  color: white;
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.search-box button i {
+  margin-right: 5px;
+}
+
+.search-box button:hover {
+  background-color: #0097a7;
+}
+
+.weather-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.navbar {
+  flex-direction: row-reverse;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 15px 40px;
+  color: white;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00bcd4;
+}
+
+.card {
+  width: 260px;
+  background:rgba(0, 0, 0, 0.806);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.card h4 {
+  font-weight: 400;
+  color: #ddd;
+  margin-top: 0;
+}
+
+.temp {
+  font-size: 40px;
+  margin: 10px 0;
+}
+

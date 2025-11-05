@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+  <div>
+    <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  </div>
+  
+</nav>
+
+  <header>
+    <h1><i class="fa-solid fa-cloud-sun"></i> 3-Day Weather Forecast</h1>
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i> Find</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="weather-container" id="weatherContainer">
+      <!-- Default cards -->
+      <div class="card">
+        <h3>Today</h3>
+        <h4><i class='fa-solid fa-location-dot'></i> Cairo</h4>
+        <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="Weather Icon">
+        <div class='temp'>27°C</div>
+        <p>Sunny</p>
+        <p><i class='fa-solid fa-wind'></i> Wind: 10 km/h</p>
+        <p><i class='fa-solid fa-droplet'></i> Humidity: 35%</p>
+      </div>
+
+      <div class="card">
+        <h3>Tomorrow</h3>
+        <h4><i class='fa-solid fa-location-dot'></i> Cairo</h4>
+        <img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon">
+        <div class='temp'>25°C</div>
+        <p>Cloudy</p>
+        <p><i class='fa-solid fa-wind'></i> Wind: 14 km/h</p>
+        <p><i class='fa-solid fa-droplet'></i> Humidity: 40%</p>
+      </div>
+
+      <div class="card">
+        <h3>Next Day</h3>
+        <h4><i class='fa-solid fa-location-dot'></i> Cairo</h4>
+        <img src="https://cdn.weatherapi.com/weather/64x64/day/308.png" alt="Weather Icon">
+        <div class='temp'>22°C</div>
+        <p>Rainy</p>
+        <p><i class='fa-solid fa-wind'></i> Wind: 12 km/h</p>
+        <p><i class='fa-solid fa-droplet'></i> Humidity: 50%</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+  <p>Follow us:</p>
+  <div class="social-icons">
+    <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+
+    <p>Copyright © 2025 Weather App | Designed by Mariam Lotfy 💜</p>
+
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
